@@ -1,0 +1,54 @@
+{
+  "blocks": {
+    "ethereum": 25768494,
+    "arbitrum": 495180941,
+    "mantle": 99381744,
+    "base": 50052231,
+    "ink": 53395397
+  },
+  "target": {
+    "adapter": "0x85d456b2dff1fd8245387c0bfb64dfb700e98ef3",
+    "locked_rseth": 42595.79630912066,
+    "token": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+    "endpoint": "0x1a44076050125825900e736c501f859c50fe728c",
+    "owner": "0xcbcdd778aa25476f203814214dd3e9b9c46829a1",
+    "msgInspector": "0x0000000000000000000000000000000000000000",
+    "decimalConversionRate": 1000000000000,
+    "approvalRequired": null
+  },
+  "solvency": {
+    "remotes": {
+      "Arbitrum": {
+        "oft": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+        "chain": 42161,
+        "totalSupply": 17090.312665
+      },
+      "Mantle": {
+        "oft": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+        "chain": 5000,
+        "totalSupply": 1495.038883
+      },
+      "Base": {
+        "oft": "0x1bc71130a0e39942a7658878169764bbd8a45993",
+        "chain": 8453,
+        "totalSupply": 16660.60905
+      },
+      "Ink": {
+        "oft": "0xc3eacf0612346366db554c991d7858716db09f58",
+        "chain": 57073,
+        "totalSupply": 6494.655469
+      }
+    },
+    "locked_rseth_ethereum": 42595.79630912066,
+    "sum_remote_oft_supply": 41740.616067,
+    "surplus_locked_minus_remote": 855.180242,
+    "solvent": true
+  },
+  "authority": {
+    "endpoint_delegate": "0xcbcdd778aa25476f203814214dd3e9b9c46829a1",
+    "adapter_owner": "0xcbcdd778aa25476f203814214dd3e9b9c46829a1"
+  },
+  "config": {
+    "rseth_total_supply_ethereum": 426970.896411056
+  }
+}

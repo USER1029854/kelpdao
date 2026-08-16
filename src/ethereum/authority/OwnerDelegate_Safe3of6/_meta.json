@@ -1,0 +1,21 @@
+{
+  "address": "0xcbcdd778aa25476f203814214dd3e9b9c46829a1",
+  "chain": 1,
+  "name": "GnosisSafeProxy",
+  "verified": true,
+  "proxy": true,
+  "implementation": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+  "dest": "src/ethereum/authority/OwnerDelegate_Safe3of6",
+  "compiler": "v0.7.6+commit.7338295f",
+  "evm": "Default",
+  "optimizer": "0/200",
+  "license": "GNU LGPLv3",
+  "ctor_args": "",
+  "written": [
+    "GnosisSafeProxy.sol"
+  ],
+  "hardcoded_addresses": [
+    "0xa619486e00000000000000000000000000000000",
+    "0xffffffffffffffffffffffffffffffffffffffff"
+  ]
+}

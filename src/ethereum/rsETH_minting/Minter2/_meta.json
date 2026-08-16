@@ -1,0 +1,31 @@
+{
+  "address": "0x349a73444b1a310bae67ef67973022020d70020d",
+  "chain": 1,
+  "name": "TransparentUpgradeableProxy",
+  "verified": true,
+  "proxy": true,
+  "implementation": "0xc59110239240761ccd3e670288443316e10dd271",
+  "dest": "src/ethereum/rsETH_minting/Minter2",
+  "compiler": "v0.8.21+commit.d9974bed",
+  "evm": "shanghai",
+  "optimizer": "1/10000",
+  "license": "",
+  "ctor_args": "",
+  "written": [
+    "lib/openzeppelin-contracts/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+    "lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol",
+    "lib/openzeppelin-contracts/contracts/proxy/Proxy.sol",
+    "lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Upgrade.sol",
+    "lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol",
+    "lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol",
+    "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC1822.sol",
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol"
+  ],
+  "hardcoded_addresses": [
+    "0x360894a13ba1a3210667c828492db98dca3e2076",
+    "0x4910fdfa16fed3260ed0e7147f7cc6da11a60208",
+    "0xa3f0ad74e5423aebfd80d3ef4346578335a9a72a",
+    "0xb53127684a568b3173ae13b9f8a6016e243e63b6"
+  ]
+}

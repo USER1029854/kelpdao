@@ -1,0 +1,12 @@
+{
+  "dvn": "0x747c741496a507e4b404b50463e691a8d692f6ac",
+  "chain": 1,
+  "quorum": null,
+  "signerSize": null,
+  "vid": null,
+  "creation_block": 20516098,
+  "creator": "0x9f403140bc0574d7d36ea472b82daa1bbd4ef327",
+  "active_signers": [],
+  "removed_signers": [],
+  "roles": {}
+}

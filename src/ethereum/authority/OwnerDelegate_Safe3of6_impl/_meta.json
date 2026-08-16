@@ -1,0 +1,37 @@
+{
+  "address": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+  "chain": 1,
+  "name": "GnosisSafe",
+  "verified": true,
+  "proxy": false,
+  "implementation": null,
+  "dest": "src/ethereum/authority/OwnerDelegate_Safe3of6_impl",
+  "compiler": "v0.7.6+commit.7338295f",
+  "evm": "Default",
+  "optimizer": "0/200",
+  "license": "GNU LGPLv3",
+  "ctor_args": "",
+  "written": [
+    "contracts/GnosisSafe.sol",
+    "contracts/base/Executor.sol",
+    "contracts/base/FallbackManager.sol",
+    "contracts/base/GuardManager.sol",
+    "contracts/base/ModuleManager.sol",
+    "contracts/base/OwnerManager.sol",
+    "contracts/common/Enum.sol",
+    "contracts/common/EtherPaymentFallback.sol",
+    "contracts/common/SecuredTokenTransfer.sol",
+    "contracts/common/SelfAuthorized.sol",
+    "contracts/common/SignatureDecoder.sol",
+    "contracts/common/Singleton.sol",
+    "contracts/common/StorageAccessible.sol",
+    "contracts/external/GnosisSafeMath.sol",
+    "contracts/interfaces/ISignatureValidator.sol"
+  ],
+  "hardcoded_addresses": [
+    "0x47e79534a245952e8b16893a336b85a3d9ea9fa8",
+    "0x4a204f620c8c5ccdca3fd54d003badd85ba50043",
+    "0x6c9a6c4a39284e37ed1cf53d337577d14212a487",
+    "0xbb8310d486368db6bd6f849402fdd73ad53d316b"
+  ]
+}

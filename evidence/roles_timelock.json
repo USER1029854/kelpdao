@@ -1,0 +1,20 @@
+{
+  "address": "0x49bd9989e31ad35b0a62c20be86335196a3135b1",
+  "chain": 1,
+  "creation_block": 19811860,
+  "roles": {
+    "TIMELOCK_ADMIN_ROLE": [
+      "0x0000000000000000000000000000000000000001",
+      "0x49bd9989e31ad35b0a62c20be86335196a3135b1"
+    ],
+    "PROPOSER_ROLE": [
+      "0xb3696a817d01c8623e66d156b6798291fa10a46d"
+    ],
+    "CANCELLER_ROLE": [
+      "0xb3696a817d01c8623e66d156b6798291fa10a46d"
+    ],
+    "EXECUTOR_ROLE": [
+      "0x0000000000000000000000000000000000000000"
+    ]
+  }
+}
