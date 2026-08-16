@@ -88,6 +88,7 @@ docs/                    THE MAP + THE AUDIT
   07 SECURITY_AUDIT        system model, on/off-chain boundary, verdict
   08 ENTRYPOINT_ENUMERATION   artifact 1: every entry point, guard, non-exploitability reason
   09 STATE_DEPENDENCY_MAP     artifact 2: what writes/reads each state, compositions worked
+  10 AUDIT_DEEP_DIVE          pass 2: endpoint-level proof of field-binding, replay, quorum, config coherence
 evidence/                machine-readable live-state artifacts (JSON) behind every claim in docs/
 tools/                   the scripts used to gather everything; re-runnable by the auditor (see below)
 ADDRESS_INDEX.md         every address -> what it is -> file location
