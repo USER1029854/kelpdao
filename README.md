@@ -11,9 +11,14 @@ a map, not a report about one. **Nothing that matters here is unread, unrecovere
 or unnamed;** the small number of items that genuinely resist on-chain resolution
 are listed explicitly in [`docs/06_UNRESOLVED.md`](docs/06_UNRESOLVED.md).
 
-> This repo makes **no exploitability judgement**. It assembles what an auditor
-> needs so the next step can reason about security without going back to a block
-> explorer.
+> The original assembly made **no exploitability judgement** — it gathered what an
+> auditor needs. A subsequent **security audit** of the assembled system now lives
+> in [`docs/07_SECURITY_AUDIT.md`](docs/07_SECURITY_AUDIT.md), with the exhaustive
+> entry-point enumeration ([`08`](docs/08_ENTRYPOINT_ENUMERATION.md)) and the
+> state-dependency/composition map ([`09`](docs/09_STATE_DEPENDENCY_MAP.md)).
+> **Verdict: no unprivileged on-chain economic or access vulnerability found; the
+> system's safety reduces to the off-chain DVN honesty the bridge assumes** —
+> the same trust that failed in April 2026.
 
 ---
 
@@ -78,7 +83,11 @@ src/                     REAL SOURCE of every contract in the graph (718 .sol fi
     authority/            the 3-of-6 owner/delegate Gnosis Safe (proxy+impl)
   arbitrum/               RSETH_OFT + its LayerZero libs + DVNs (burn-source peer)
   mantle/ base/ ink/      the other three remote RSETH_OFT peers
-docs/                    THE MAP — analysis, both-direction trust graph, exploit, authority, integrity, unresolved
+docs/                    THE MAP + THE AUDIT
+  01–06                    trust graph, exploit, authority/state, off-chain trust, integrity, unresolved
+  07 SECURITY_AUDIT        system model, on/off-chain boundary, verdict
+  08 ENTRYPOINT_ENUMERATION   artifact 1: every entry point, guard, non-exploitability reason
+  09 STATE_DEPENDENCY_MAP     artifact 2: what writes/reads each state, compositions worked
 evidence/                machine-readable live-state artifacts (JSON) behind every claim in docs/
 tools/                   the scripts used to gather everything; re-runnable by the auditor (see below)
 ADDRESS_INDEX.md         every address -> what it is -> file location
