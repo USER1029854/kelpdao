@@ -1,0 +1,32 @@
+{
+  "address": "0x7159107483e623707c18c6e06cbc095bd0717783",
+  "chain": 1,
+  "name": "RSETH",
+  "verified": true,
+  "proxy": false,
+  "implementation": null,
+  "dest": "src/ethereum/rsETH_token/rsETH_proxy_impl",
+  "compiler": "v0.8.27+commit.40a35a09",
+  "evm": "cancun",
+  "optimizer": "1/4000",
+  "license": "",
+  "ctor_args": "",
+  "written": [
+    "contracts/RSETH.sol",
+    "contracts/utils/UtilLib.sol",
+    "contracts/utils/LRTConfigRoleChecker.sol",
+    "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol",
+    "lib/openzeppelin-contracts-upgradeable/contracts/security/PausableUpgradeable.sol",
+    "contracts/utils/LRTConstants.sol",
+    "contracts/interfaces/ILRTConfig.sol",
+    "lib/openzeppelin-contracts/contracts/access/IAccessControl.sol",
+    "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/IERC20Upgradeable.sol",
+    "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/extensions/IERC20MetadataUpgradeable.sol",
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+    "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol"
+  ],
+  "hardcoded_addresses": [
+    "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  ]
+}

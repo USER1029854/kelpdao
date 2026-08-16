@@ -1,0 +1,50 @@
+[
+  {
+    "file": "@layerzerolabs/lz-evm-oapp-v2/contracts/oapp/OAppReceiver.sol",
+    "status": "DIFFERS",
+    "diff_lines": 18,
+    "diff_sample": "--- upstream\n+++ embedded\n@@ -5,3 +5,3 @@\n error OnlyEndpoint(address addr);\n-uint64 internal constant RECEIVER_VERSION = 2;\n+uint64 internal constant RECEIVER_VERSION = 1;\n function oAppVersion() public view virtual returns (uint64 senderVersion, uint64 receiverVersion) {\n@@ -9,8 +9,4 @@\n }\n-function isComposeMsgSender(\n-Origin calldata ,\n-bytes calldata ,\n-address _sender\n-) public view virtual returns (bool) {\n-return _sender == address(this);\n+function composeMsgSender() public view virtual returns (address sender) {\n+return address(this);\n }"
+  },
+  {
+    "file": "@layerzerolabs/lz-evm-oapp-v2/contracts/oapp/OAppCore.sol",
+    "status": "DIFFERS",
+    "diff_lines": 8,
+    "diff_sample": "--- upstream\n+++ embedded\n@@ -12,5 +12,2 @@\n function setPeer(uint32 _eid, bytes32 _peer) public virtual onlyOwner {\n-_setPeer(_eid, _peer);\n-}\n-function _setPeer(uint32 _eid, bytes32 _peer) internal virtual {\n peers[_eid] = _peer;"
+  },
+  {
+    "file": "@layerzerolabs/lz-evm-oapp-v2/contracts/oapp/OAppSender.sol",
+    "status": "IDENTICAL"
+  },
+  {
+    "file": "@layerzerolabs/lz-evm-oapp-v2/contracts/oapp/OApp.sol",
+    "status": "IDENTICAL"
+  },
+  {
+    "file": "@layerzerolabs/lz-evm-oapp-v2/contracts/oft/OFTCore.sol",
+    "status": "DIFFERS",
+    "diff_lines": 23,
+    "diff_sample": "--- upstream\n+++ embedded\n@@ -20,6 +20,3 @@\n }\n-function oftVersion() external pure virtual returns (bytes4 interfaceId, uint64 version) {\n-return (type(IOFT).interfaceId, 1);\n-}\n-function sharedDecimals() public view virtual returns (uint8) {\n+function sharedDecimals() public pure virtual returns (uint8) {\n return 6;\n@@ -63,3 +60,2 @@\n (uint256 amountSentLD, uint256 amountReceivedLD) = _debit(\n-msg.sender,\n _sendParam.amountLD,\n@@ -71,3 +67,3 @@\n oftReceipt = OFTReceipt(amountSentLD, amountReceivedLD);\n-emit OFTSent(msgReceipt.guid, _sendParam.dstEid, msg.sender, amountSentLD, amountReceivedLD);\n+emit OFTSent(msgReceipt.guid, _sendParam.dstEid, msg.sender, amountSentLD);\n }\n@@ -140,3 +136,2 @@\n function _debit(\n-address _from,\n uint256 _amountLD,"
+  },
+  {
+    "file": "@layerzerolabs/lz-evm-oapp-v2/contracts/oft/OFTAdapter.sol",
+    "status": "DIFFERS",
+    "diff_lines": 19,
+    "diff_sample": "--- upstream\n+++ embedded\n@@ -14,3 +14,6 @@\n }\n-function token() public view returns (address) {\n+function oftVersion() external pure virtual returns (bytes4 interfaceId, uint64 version) {\n+return (type(IOFT).interfaceId, 1);\n+}\n+function token() external view returns (address) {\n return address(innerToken);\n@@ -21,3 +24,2 @@\n function _debit(\n-address _from,\n uint256 _amountLD,\n@@ -27,3 +29,3 @@\n (amountSentLD, amountReceivedLD) = _debitView(_amountLD, _minAmountLD, _dstEid);\n-innerToken.safeTransferFrom(_from, address(this), amountSentLD);\n+innerToken.safeTransferFrom(msg.sender, address(this), amountSentLD);\n }"
+  },
+  {
+    "file": "@layerzerolabs/lz-evm-oapp-v2/contracts/oft/libs/OFTMsgCodec.sol",
+    "status": "IDENTICAL"
+  },
+  {
+    "file": "@openzeppelin/contracts/access/Ownable.sol",
+    "status": "IDENTICAL"
+  },
+  {
+    "file": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "status": "IDENTICAL"
+  },
+  {
+    "file": "@openzeppelin/contracts/utils/Address.sol",
+    "status": "IDENTICAL"
+  }
+]

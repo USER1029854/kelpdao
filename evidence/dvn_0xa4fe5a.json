@@ -1,0 +1,38 @@
+{
+  "dvn": "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+  "chain": 1,
+  "quorum": 1,
+  "signerSize": 1,
+  "vid": 101,
+  "creation_block": 21223166,
+  "creator": "0xb52fa54fc261398058c3ac7b8dd442d7d8b9f0b6",
+  "active_signers": [],
+  "removed_signers": [],
+  "roles": {
+    "MESSAGE_LIB_ROLE": [
+      "0x4d73adb72bc3dd368966edd0f0b2148401a178e2",
+      "0x74f55bc2a79a27a0bf1d1a35db5d0fc36b9fdb9d",
+      "0xbb2ea70c9e858123480642cf96acbcce1372dce1",
+      "0xd231084bfb234c107d3ee2b22f97f3346fdaf705"
+    ],
+    "ADMIN_ROLE": [
+      "0x2390bbee104faaed941a17492b5ebf2bed206973",
+      "0x257cd69b0069494240757c66e6aa341ec578b3e1",
+      "0x29f7338c822a2f2e3cfe44e649e5959c1e5c62e7",
+      "0x67f0ddb1036e65670be717545b69824e2ff4a6f6",
+      "0x67f694fb261b2d36b3635b0d6f60b3c6125b41ed",
+      "0x6c01050d46c98ba23d952c424fe032dc839380f5",
+      "0xb52fa54fc261398058c3ac7b8dd442d7d8b9f0b6",
+      "0xb8ff877ed78ba520ece21b1de7843a8a57ca47cb",
+      "0xc1973653d87f58a9497ee9dcb925a66291aa2159",
+      "0xcf9250f665d6168b6ada8ec163ac41a1168101cf",
+      "0xd3a227725c3eae3681eb2817ef6c09200ba46a3f",
+      "0xd95d7761a585bbc1b59b4b6f441b9edc2878dade",
+      "0xdf37aa46f47f999ebca1a983749f2ba46dada940",
+      "0xea0aecc0442bb1ee4e1c141f4d52129e0d7abf64",
+      "0xf41300586910a8b481aa08667bd27d3146fbf120",
+      "0xf5faa00911f5c4525bcfd7391455920e4a6615f6",
+      "0xf77f53c7c2f930b5fac7e00a99f94ab3639533e7"
+    ]
+  }
+}

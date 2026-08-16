@@ -1,0 +1,47 @@
+{
+  "oapp": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+  "chain": 42161,
+  "endpoint": "0x1a44076050125825900e736c501f859c50fe728c",
+  "delegate": "0x96d97d66d4290c9182a09470a5775ff90daf922c",
+  "channels": {
+    "30101": {
+      "eid": 30101,
+      "chain_name": "Ethereum",
+      "peer": "0x00000000000000000000000085d456b2dff1fd8245387c0bfb64dfb700e98ef3",
+      "peer_addr": "0x85d456b2dff1fd8245387c0bfb64dfb700e98ef3",
+      "receive_library": "0x7b9e184e07a6ee1ac23eae0fe8d6be2f663f05e6",
+      "receive_library_is_default": false,
+      "receive_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x19670df5e16bea2ba9b9e68b48c054c5baea06b8",
+          "0x2f55c492897526677c5b68fb199ea31e2c126416",
+          "0xa7b5189bca84cd304d8553977c7c614329750d99",
+          "0xf2e380c90e6c09721297526dbc74f870e114dfcb"
+        ],
+        "optionalDVNs": []
+      },
+      "send_library": "0x975bcd720be66659e3eb3c0e4f1866a3020e493a",
+      "send_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x19670df5e16bea2ba9b9e68b48c054c5baea06b8",
+          "0x2f55c492897526677c5b68fb199ea31e2c126416",
+          "0xa7b5189bca84cd304d8553977c7c614329750d99",
+          "0xf2e380c90e6c09721297526dbc74f870e114dfcb"
+        ],
+        "optionalDVNs": []
+      },
+      "send_executor": {
+        "maxMessageSize": 10000,
+        "executor": "0x31cae3b7fb82d847621859fb1585353c5720660d"
+      }
+    }
+  }
+}

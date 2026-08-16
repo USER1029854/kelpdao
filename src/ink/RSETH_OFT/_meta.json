@@ -1,0 +1,12 @@
+{
+  "address": "0xc3eacf0612346366db554c991d7858716db09f58",
+  "chain": 57073,
+  "chain_name": "Ink",
+  "name": "RSETH_OFT",
+  "compiler": "v0.8.22+commit.4fc1097e",
+  "verified": true,
+  "source_explorer": "blockscout:inkonchain",
+  "written": [
+    "RSETH_OFT.sol"
+  ]
+}

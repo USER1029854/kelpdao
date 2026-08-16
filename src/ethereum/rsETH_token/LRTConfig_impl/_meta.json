@@ -1,0 +1,39 @@
+{
+  "address": "0xd4f475a7df199b3106f622a3a825ff399d4dafce",
+  "chain": 1,
+  "name": "LRTConfig",
+  "verified": true,
+  "proxy": false,
+  "implementation": null,
+  "dest": "src/ethereum/rsETH_token/LRTConfig_impl",
+  "compiler": "v0.8.27+commit.40a35a09",
+  "evm": "cancun",
+  "optimizer": "1/4000",
+  "license": "",
+  "ctor_args": "",
+  "written": [
+    "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/math/MathUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/math/SafeCastUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/math/SignedMathUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts/utils/math/Math.sol",
+    "contracts/external/eigenlayer/interfaces/IStrategy.sol",
+    "contracts/external/eigenlayer/libraries/SlashingLib.sol",
+    "contracts/interfaces/ILRTConfig.sol",
+    "contracts/interfaces/ILRTDepositPool.sol",
+    "contracts/LRTConfig.sol",
+    "contracts/utils/LRTConstants.sol",
+    "contracts/utils/UtilLib.sol"
+  ],
+  "hardcoded_addresses": [
+    "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  ]
+}

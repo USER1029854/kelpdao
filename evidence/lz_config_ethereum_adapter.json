@@ -1,0 +1,164 @@
+{
+  "oapp": "0x85d456b2dff1fd8245387c0bfb64dfb700e98ef3",
+  "chain": 1,
+  "endpoint": "0x1a44076050125825900e736c501f859c50fe728c",
+  "delegate": "0xcbcdd778aa25476f203814214dd3e9b9c46829a1",
+  "channels": {
+    "30110": {
+      "eid": 30110,
+      "chain_name": "Arbitrum",
+      "peer": "0x0000000000000000000000004186bfc76e2e237523cbc30fd220fe055156b41f",
+      "peer_addr": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+      "receive_library": "0xc02ab410f0734efa3f14628780e6e695156024c2",
+      "receive_library_is_default": false,
+      "receive_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_library": "0xbb2ea70c9e858123480642cf96acbcce1372dce1",
+      "send_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_executor": {
+        "maxMessageSize": 10000,
+        "executor": "0x173272739bd7aa6e4e214714048a9fe699453059"
+      }
+    },
+    "30181": {
+      "eid": 30181,
+      "chain_name": "Mantle",
+      "peer": "0x0000000000000000000000004186bfc76e2e237523cbc30fd220fe055156b41f",
+      "peer_addr": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+      "receive_library": "0xc02ab410f0734efa3f14628780e6e695156024c2",
+      "receive_library_is_default": false,
+      "receive_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_library": "0xbb2ea70c9e858123480642cf96acbcce1372dce1",
+      "send_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_executor": {
+        "maxMessageSize": 10000,
+        "executor": "0x173272739bd7aa6e4e214714048a9fe699453059"
+      }
+    },
+    "30184": {
+      "eid": 30184,
+      "chain_name": "Base",
+      "peer": "0x0000000000000000000000001bc71130a0e39942a7658878169764bbd8a45993",
+      "peer_addr": "0x1bc71130a0e39942a7658878169764bbd8a45993",
+      "receive_library": "0xc02ab410f0734efa3f14628780e6e695156024c2",
+      "receive_library_is_default": false,
+      "receive_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_library": "0xbb2ea70c9e858123480642cf96acbcce1372dce1",
+      "send_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_executor": {
+        "maxMessageSize": 10000,
+        "executor": "0x173272739bd7aa6e4e214714048a9fe699453059"
+      }
+    },
+    "30339": {
+      "eid": 30339,
+      "chain_name": "Ink",
+      "peer": "0x000000000000000000000000c3eacf0612346366db554c991d7858716db09f58",
+      "peer_addr": "0xc3eacf0612346366db554c991d7858716db09f58",
+      "receive_library": "0xc02ab410f0734efa3f14628780e6e695156024c2",
+      "receive_library_is_default": false,
+      "receive_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_library": "0xbb2ea70c9e858123480642cf96acbcce1372dce1",
+      "send_uln": {
+        "confirmations": 64,
+        "requiredDVNCount": 4,
+        "optionalDVNCount": 0,
+        "optionalDVNThreshold": 0,
+        "requiredDVNs": [
+          "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+          "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+          "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+          "0xa59ba433ac34d2927232918ef5b2eaafcf130ba5"
+        ],
+        "optionalDVNs": []
+      },
+      "send_executor": {
+        "maxMessageSize": 10000,
+        "executor": "0x173272739bd7aa6e4e214714048a9fe699453059"
+      }
+    }
+  }
+}
